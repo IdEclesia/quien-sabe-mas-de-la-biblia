@@ -758,7 +758,7 @@ function mostrarPaso(){
   $('step-'+step).classList.add('active');$('lesson-panel').scrollTop=0;
   if(step===TOTAL_PASOS&&grupo)canalSel='grupo';else if(canalSel==='grupo'&&!grupo)canalSel='comunidad';
   pintarCanal();cargarForo();
-  clearInterval(pollG);if(step===TOTAL_PASOS)((LECC===3||LECC===4||LECC===6)?cargarComunidadResp():cargarGrupo());}
+  clearInterval(pollG);if(step===TOTAL_PASOS)(([3,4,6,7,8,9].includes(LECC))?cargarComunidadResp():cargarGrupo());}
 async function finalizarSemana(){
   if(PREVIEW)return alert('Vista previa: aquí se finalizaría la lección. No se guardó nada.');
   for(let s=0;s<=TOTAL_PASOS;s++){const v=_vacios(s);if(v.length){
@@ -1313,7 +1313,190 @@ async function idoloGuardar(){
   if(b)b.disabled=false;
   if(error){console.error(error);return say('No se pudo guardar: '+error.message);}
   say('Guardado ✓ Llévalo a tu comunidad para orar. (Lo pueden ver los líderes del curso.)',true);}
-const LECX={1:LEC1,2:LEC2,3:LEC3,4:LEC4,5:LEC5,6:LEC6};
+// Contenido de la Lección 7
+const LEC7={etiq:['Módulo 1','Módulo 2','Módulo 3','Módulo 4','📝 Taller'],
+foro:['Comparte con el grupo si sueles ver la vida cristiana y la misión más como una meta privada de crecimiento personal o como un impulso hacia los demás.','Si te animas, cuenta qué pasa en tu corazón cuando sientes que “deberías” acercarte a alguien: ¿te vas hacia la obligación (legalismo) o hacia la indiferencia (licencia)?','Comparte cómo cambia tu actitud hacia una persona difícil cuando recuerdas que Dios te amó a ti primero sin tener nada en común contigo. Anímense unos a otros.','Cuenta qué barrera concreta (miedo, comodidad, prejuicio) sientes hoy en un área misional y cómo puedes llevarla a Jesús.'],
+pasos:[
+`<h2>Lección 7: La Misión</h2><h3>Módulo 1 · Introducción: De una Fe Privada a un Movimiento Hacia Afuera</h3>
+<p>Cuando escuchamos palabras como transformación, renovación o crecimiento, tendemos a pensar en ellas únicamente como procesos privados e internos: mi crecimiento, mi sanidad, mi relación con Dios. Sin embargo, el Evangelio nunca fue diseñado para quedarse encerrado en nuestro interior.</p>
+<p>Cuando la gracia de Dios obra genuinamente en nosotros, produce un doble movimiento que se refleja mutuamente: un movimiento interno (ver nuestro pecado, arrepentirnos y experimentar gozo) que impulsa de forma natural un movimiento externo de amor, servicio y misión hacia las personas y la cultura que nos rodea. Porque es el Evangelio del Reino, no puede permanecer privado.</p>
+<h3>Base Bíblica</h3>
+<blockquote>“Porque vosotros, hermanos, a libertad fuisteis llamados; solamente que no uséis la libertad como ocasión para la carne, sino servíos por amor los unos a los otros.” (Gálatas 5:13)</blockquote>
+<h3>Pregunta de Reflexión Personal</h3>`
++_q('l7_m1_a','Al evaluar tu caminar con Dios últimamente, ¿sientes que tu fe está enfocada casi exclusivamente en tu propio bienestar y crecimiento privado, o notas que la gracia te está impulsando hacia afuera para servir y amar a otros? ¿Por qué?')+_nav(0),
+`<h2>La Trampa del “Debería”</h2><h3>Módulo 2 · Legalismo vs. Licencia en la Misión</h3>
+<p>Todos sabemos que debemos amar a nuestro prójimo y compartir las buenas nuevas, pero la realidad es que muchas veces no tenemos ganas de hacerlo, especialmente con personas con las que no tenemos nada en común. Cuando nos enfrentamos a la falta de motivación, la ley por sí sola no puede cambiar nuestro corazón; solo nos dice lo que deberíamos hacer.</p>
+<p>Ante ese dilema, solemos caer en dos extremos que no provienen del Evangelio: el <strong>legalismo</strong> (forzarnos a amar y servir por pura obligación y culpa, de forma mecánica y sin gozo) o la <strong>licencia</strong> (ignorar la necesidad del otro y no hacer nada porque no nos nace). Ninguno de estos caminos honra a Jesús, porque el verdadero combustible para la misión no es la presión del deber, sino la gracia.</p>
+<h3>Base Bíblica</h3>
+<blockquote>“Porque el amor de Cristo nos constriñe...” (2 Corintios 5:14)</blockquote>
+<h3>Pregunta de Reflexión Personal</h3>`
++_q('l7_m2_a','Cuando piensas en acercarte a alguien diferente a ti o en servir a otros y sientes falta de ganas, ¿hacia qué lado te inclinas más: hacia el cumplimiento mecánico por culpa (legalismo) o hacia el desinterés y la pasividad (licencia)?')+_nav(1),
+`<h2>El Combustible del Evangelio</h2><h3>Módulo 3 · Amar Como Fuimos Amados</h3>
+<p>¿Cómo pasamos de un amor condicional —donde solo amamos a quienes nos caen bien, piensan igual o tienen intereses parecidos— a un amor genuino y gozoso? La respuesta no es imponernos más exigencias, sino volver a mirar el Evangelio.</p>
+<p>Cuando permitimos que la gracia renueve nuestra mente, descubrimos que la raíz de nuestra apatía hacia otros es nuestro propio egoísmo. Al recordar que Dios tomó la iniciativa de acercarse a nosotros y amarnos cuando éramos sus enemigos y no teníamos absolutamente nada en común con Él, nuestro corazón se ablanda. La misión deja de ser una carga pesada para convertirse en el desbordamiento natural de alguien que ha sido profundamente amado primero.</p>
+<h3>Base Bíblica</h3>
+<blockquote>“Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros.” (Romanos 5:8)</blockquote>
+<h3>Pregunta de Reflexión Personal</h3>`
++_q('l7_m3_a','Piensa en alguien de tu entorno (un vecino, familiar o compañero) con quien te cuesta conectar o amar: ¿de qué manera recordar que Dios te amó y se acercó a ti siendo aún pecador transforma tu actitud hacia esa persona?')+_nav(2),
+`<h2>Llegando al Corazón de la Misión</h2><h3>Módulo 4</h3>
+<p>Si hoy sientes poco deseo de amar, servir o compartir tu fe con quienes te rodean, la solución del Evangelio no es simplemente decirte “hazlo de una vez”. La verdadera solución es detenerte a examinar tu corazón, arrepentirte del egoísmo o los ídolos que te frenan, y discernir qué verdad del Evangelio estás dejando de creer en esa situación.</p>
+<p>La gracia de Dios siempre está en marcha extendiendo su Reino. Cuando el Evangelio renueva lo que creemos por dentro, inevitablemente renueva nuestra disposición para aprovechar las oportunidades de amor y servicio que Dios pone cada día en nuestro camino.</p>
+<h3>Base Bíblica</h3>
+<blockquote>“Venga tu reino. Hágase tu voluntad, como en el cielo, así también en la tierra.” (Mateo 6:10)</blockquote>
+<h3>Pregunta de Reflexión Personal</h3>`
++_q('l7_m4_a','Identifica una oportunidad misional concreta en tu rutina (mostrar hospitalidad, conversar con un compañero de trabajo, servir a alguien en necesidad o hablar de Jesús en tu familia): ¿qué obstáculo interno o incredulidad te está frenando hoy en esa área?')
++'<p>Con este ejercicio cerramos los contenidos personales de la Lección 7: La Misión.</p>'+_nav(3),
+`<h2 class="taller-title">Reflexión en Comunidad: Una Comunidad Cerrada en Sí Misma y una Comunidad Impulsada por la Gracia</h2>
+<p><strong>Objetivo:</strong> compartir con toda la comunidad lo que estás entendiendo de la lección. Es un espacio libre para escribir lo que quieras: aquí nadie corrige ni aprueba lo que escribes.</p>
+<div class="task-card task-group"><h3>💬 Reflexión en Comunidad</h3>
+<div class="com-q">
+<h4 class="com-h">Pregunta 1</h4>
+<p><strong>1. ¿Cómo se comporta, actúa y convive una comunidad que vive el Evangelio como algo privado o por mera obligación?</strong> Reflexionen sobre lo que ocurre cuando un grupo se enfoca solo en su propio bienestar espiritual, evita involucrarse con personas diferentes o sirve únicamente por compromiso religioso y sin gozo.</p>
+<textarea id="com-q1" placeholder="Escribe aquí tu respuesta..." oninput="this.dataset.tocado=1"></textarea>
+<div class="com-acciones"><button class="btn btn-blue" id="com-send-1" onclick="enviarRespCom(1)">Enviar mi respuesta</button><button class="btn btn-secondary" id="com-ver-1" onclick="verRespCom(1)">Ver respuestas de otros</button></div>
+<div class="com-msg" id="com-msg-1" role="status"></div>
+<div class="com-lista" id="com-lista-1" hidden></div>
+<div class="com-count" id="com-count-1"></div>
+<div class="approval-list" id="com-chips-1"></div>
+</div>
+<div class="com-q">
+<h4 class="com-h">Pregunta 2</h4>
+<p><strong>2. ¿Cómo se comporta, actúa y convive una comunidad impulsada hacia afuera por el desborde de la gracia?</strong> Describan cómo se transforma el ambiente, la hospitalidad y el impacto en el barrio o ciudad cuando los creyentes sirven y aman como un reflejo natural del amor que recibieron de Cristo.</p>
+<textarea id="com-q2" placeholder="Escribe aquí tu respuesta..." oninput="this.dataset.tocado=1"></textarea>
+<div class="com-acciones"><button class="btn btn-blue" id="com-send-2" onclick="enviarRespCom(2)">Enviar mi respuesta</button><button class="btn btn-secondary" id="com-ver-2" onclick="verRespCom(2)">Ver respuestas de otros</button></div>
+<div class="com-msg" id="com-msg-2" role="status"></div>
+<div class="com-lista" id="com-lista-2" hidden></div>
+<div class="com-count" id="com-count-2"></div>
+<div class="approval-list" id="com-chips-2"></div>
+</div>
+</div>
+<div class="navigation-bar"><button class="btn btn-secondary" onclick="nextStep(3)">Volver al Módulo 4</button><button class="btn" onclick="finalizarSemana()">Finalizar Lección 7</button></div>`]};
+// Contenido de la Lección 8
+const LEC8={etiq:['Módulo 1','Módulo 2','Módulo 3','Módulo 4','📝 Taller'],
+foro:['Comparte con el grupo qué parte del perdón suele resultar más difícil en la práctica: dar el primer paso hacia quien nos hirió o entender que perdonar no significa fingir que no dolió.','Si te animas, cuenta qué diferencia notas entre perdonar en el corazón (cancelar la deuda) y restaurar la confianza cuando todavía no hubo arrepentimiento.','Comparte cómo cambia nuestra actitud hacia quien nos ofendió cuando comparamos su falta con la enorme deuda que Dios nos perdonó en la Cruz. Anímense unos a otros.','Cuenta qué condiciones ocultas solemos exigirle a otros antes de soltar el resentimiento, y oremos juntos para que el Espíritu nos dé fuerza para perdonar.'],
+pasos:[
+`<h2>Lección 8: El Perdón</h2><h3>Módulo 1 · Introducción: Dios Toma la Iniciativa</h3>
+<p>Perdonar a quienes nos han lastimado profundamente es una de las tareas más difíciles de la vida, y cuanto más honda es la herida, mayor es el desafío. Sin embargo, cuando el Evangelio penetra realmente en nuestro corazón, empieza a obrar a través de nuestras relaciones. No es posible perdonar de verdad a otros si no vivimos a la luz del perdón que Dios nos ha dado.</p>
+<p>La historia del Evangelio comienza con Dios tomando la iniciativa. Aunque Él era la parte ofendida por nuestro pecado y tenía todo el derecho de condenarnos y romper la relación, decidió alcanzarnos cuando aún éramos sus enemigos. En Cristo, Dios canceló nuestra deuda y abrió la puerta para que pudiéramos volver a Él.</p>
+<h3>Base Bíblica</h3>
+<blockquote>“Porque si siendo enemigos, fuimos reconciliados con Dios por la muerte de su Hijo, mucho más, estando reconciliados, seremos salvos por su vida.” (Romanos 5:10)</blockquote>
+<h3>Pregunta de Reflexión Personal</h3>`
++_q('l8_m1_a','Al pensar en el ejemplo de Dios —quien tomó la iniciativa de acercarse a nosotros cuando aún éramos sus enemigos—, ¿qué reacciones o barreras surgen en tu corazón cuando te enfrentas a alguien que te ha herido o decepcionado?')+_nav(0),
+`<h2>Perdón y Reconciliación</h2><h3>Módulo 2 · Cancelar la Deuda</h3>
+<p>El perdón que otorgamos a otros es un reflejo directo del perdón que hemos recibido en Cristo. Al igual que Dios, estamos llamados a tomar la iniciativa de abrir la puerta hacia quienes nos ofendieron, soltando el rencor y la amargura.</p>
+<p>Sin embargo, es fundamental distinguir entre perdón y reconciliación. El perdón implica un corazón que decide cancelar la deuda delante de Dios y renuncia a la venganza, pero la reconciliación plena de la relación depende también del arrepentimiento genuino de la otra persona. Perdonar significa dejar de cobrar la factura, pero “no volver a prestar dinero” hasta que haya un cambio real; aun así, nuestro deseo más profundo no es solo perdonar la ofensa, sino orar y anhelar que esa persona sea restaurada con Dios y con nosotros.</p>
+<h3>Base Bíblica</h3>
+<blockquote>“Antes sed benignos unos con otros, misericordiosos, perdonándoos unos a otros, como Dios también os perdonó a vosotros en Cristo.” (Efesios 4:32)</blockquote>
+<h3>Pregunta de Reflexión Personal</h3>`
++_q('l8_m2_a','¿Qué diferencias prácticas encuentras entre perdonar de corazón a alguien (soltar el rencor y cancelar su deuda) y restaurar la confianza cuando la otra persona aún no reconoce su falta?')+_nav(1),
+`<h2>El Poder para Perdonar</h2><h3>Módulo 3 · Comparando las Deudas</h3>
+<p>¿De dónde sacamos la fuerza para absorber el dolor y soltar el deseo de venganza cuando alguien nos ha dañado? Cuando decimos “no puedo perdonar lo que me hizo”, en el fondo estamos afirmando que el pecado de esa persona es más grande que el nuestro, y que nosotros sí merecíamos el perdón de Dios, pero ella no. Eso revela una visión muy estrecha de la santidad de Dios y de nuestra propia culpa.</p>
+<p>El Evangelio transforma nuestra perspectiva: cuando crecemos en la conciencia de nuestra propia deuda delante de un Dios santo, reconocemos que el pecado que Cristo nos perdonó en la Cruz es infinitamente mayor que cualquier ofensa cometida contra nosotros. Esa gracia desbordante es la que nos da el poder para perdonar.</p>
+<h3>Base Bíblica</h3>
+<blockquote>“Entonces su señor, llamándole, le dijo: Siervo malvado, toda aquella deuda te perdoné, porque me rogaste. ¿No debías tú también tener misericordia de tu consiervo, como yo tuve misericordia de ti?” (Mateo 18:32-33)</blockquote>
+<h3>Pregunta de Reflexión Personal</h3>`
++_q('l8_m3_a','Si comparas las ofensas que otros han cometido contra ti con la magnitud de la deuda de pecado que Dios ya te perdonó en Cristo, ¿cómo cambia tu disposición para soltar el enojo o el espíritu crítico hacia ellos?')+_nav(2),
+`<h2>Llegando al Corazón del Perdón</h2><h3>Módulo 4</h3>
+<p>El perdón verdadero siempre es costoso: significa cancelar una deuda cuando sentimos que tenemos todo el derecho de exigir un pago, y absorber el dolor, el daño o la humillación de la ofensa sin devolver mal por mal. A menudo, nuestro corazón pone condiciones silenciosas antes de perdonar (“lo perdonaré cuando me pida disculpas de rodillas”, “cuando sufra lo que yo sufrí”, “cuando admita que yo tenía la razón”).</p>
+<p>Pero así es exactamente como Jesús actuó por nosotros en la Cruz: absorbió el costo de nuestra rebelión para librarnos. Al descansar en su obra, el Espíritu Santo nos capacita para renunciar a nuestras exigencias de cobro y reflejar su misma gracia.</p>
+<h3>Base Bíblica</h3>
+<blockquote>“Porque también Cristo padeció una sola vez por los pecados, el justo por los injustos, para llevarnos a Dios...” (1 Pedro 3:18)</blockquote>
+<h3>Pregunta de Reflexión Personal</h3>`
++_q('l8_m4_a','Piensa en alguna persona de la que te has distanciado o con quien guardas irritación o rencor: ¿qué condiciones o exigencias le pone instintivamente tu corazón antes de liberarla de su culpa, y cómo puedes entregarle esa deuda hoy a Jesús?')
++'<p>Con este ejercicio cerramos los contenidos personales de la Lección 8: El Perdón.</p>'+_nav(3),
+`<h2 class="taller-title">Reflexión en Comunidad: Una Comunidad que Guarda Rencor y una Comunidad que Perdona en Cristo</h2>
+<p><strong>Objetivo:</strong> compartir con toda la comunidad lo que estás entendiendo de la lección. Es un espacio libre para escribir lo que quieras: aquí nadie corrige ni aprueba lo que escribes.</p>
+<div class="task-card task-group"><h3>💬 Reflexión en Comunidad</h3>
+<div class="com-q">
+<h4 class="com-h">Pregunta 1</h4>
+<p><strong>1. ¿Cómo se comporta, actúa y convive una comunidad donde se acumulan ofensas sin resolver y se exige “pago” por cada error?</strong> Reflexionen sobre el ambiente que se respira cuando en una iglesia o grupo se alimenta la amargura, el distanciamiento silencioso, el chisme o el cobro constante de facturas pasadas.</p>
+<textarea id="com-q1" placeholder="Escribe aquí tu respuesta..." oninput="this.dataset.tocado=1"></textarea>
+<div class="com-acciones"><button class="btn btn-blue" id="com-send-1" onclick="enviarRespCom(1)">Enviar mi respuesta</button><button class="btn btn-secondary" id="com-ver-1" onclick="verRespCom(1)">Ver respuestas de otros</button></div>
+<div class="com-msg" id="com-msg-1" role="status"></div>
+<div class="com-lista" id="com-lista-1" hidden></div>
+<div class="com-count" id="com-count-1"></div>
+<div class="approval-list" id="com-chips-1"></div>
+</div>
+<div class="com-q">
+<h4 class="com-h">Pregunta 2</h4>
+<p><strong>2. ¿Cómo se comporta, actúa y convive una comunidad que vive a la luz de la deuda cancelada por Cristo?</strong> Describan cómo cambia la convivencia, la seguridad emocional y la restauración de vínculos cuando los creyentes toman la iniciativa de perdonar y anhelan el bien y el arrepentimiento del otro.</p>
+<textarea id="com-q2" placeholder="Escribe aquí tu respuesta..." oninput="this.dataset.tocado=1"></textarea>
+<div class="com-acciones"><button class="btn btn-blue" id="com-send-2" onclick="enviarRespCom(2)">Enviar mi respuesta</button><button class="btn btn-secondary" id="com-ver-2" onclick="verRespCom(2)">Ver respuestas de otros</button></div>
+<div class="com-msg" id="com-msg-2" role="status"></div>
+<div class="com-lista" id="com-lista-2" hidden></div>
+<div class="com-count" id="com-count-2"></div>
+<div class="approval-list" id="com-chips-2"></div>
+</div>
+</div>
+<div class="navigation-bar"><button class="btn btn-secondary" onclick="nextStep(3)">Volver al Módulo 4</button><button class="btn" onclick="finalizarSemana()">Finalizar Lección 8</button></div>`]};
+// Contenido de la Lección 9
+const LEC9={etiq:['Módulo 1','Módulo 2','Módulo 3','Módulo 4','📝 Taller'],
+foro:['Comparte con el grupo hacia qué extremo sueles inclinarte en medio de una discusión: ¿tiendes a atacar para ganar la razón o a retirarte para evitar el problema?','Si te animas, cuenta qué miedo o necesidad de control suele esconderse detrás de tu reacción habitual cuando surge un desacuerdo en casa, el trabajo o la iglesia.','Comparte qué parte del ejemplo de Pablo con Pedro en Gálatas 2 te llama más la atención: ir directo a la persona, buscar el bien del Evangelio o dar espacio para que el otro responda.','Cuenta cómo cambia nuestra manera de encarar un conflicto difícil cuando recordamos que Jesús pagó el precio supremo para reconciliarnos con Dios. Oren unos por otros.'],
+pasos:[
+`<h2>Lección 9: El Conflicto</h2><h3>Módulo 1 · Introducción: Atacantes y los que se Retiran</h3>
+<p>El conflicto es una realidad inevitable en todas las relaciones humanas, y la manera en que lo manejamos revela qué tan profundo ha calado el Evangelio en nuestras vidas. Cuando surge un desacuerdo o una ofensa, nuestra reacción natural suele encajar en dos extremos carnales:</p>
+<ul>
+<li><strong>Los atacantes:</strong> se ponen a la ofensiva, argumentan como abogados para demostrar quién tiene la razón, dan rienda suelta a su enojo y priorizan ganar la batalla por encima de amar a la otra persona.</li>
+<li><strong>Los que se retiran:</strong> se ponen a la defensiva, oprimen su frustración, callan sus opiniones para “mantener una falsa paz”, minimizan el problema o se alejan físicamente porque “necesitan su espacio”.</li>
+</ul>
+<p>El hecho de que ambas respuestas se consideren “normales” demuestra que son reacciones naturales de la carne, no fruto del Evangelio.</p>
+<h3>Base Bíblica</h3>
+<blockquote>“¿De dónde vienen las guerras y los pleitos entre vosotros? ¿No es de vuestras pasiones, las cuales combaten en vuestros miembros?” (Santiago 4:1)</blockquote>
+<h3>Pregunta de Reflexión Personal</h3>`
++_q('l9_m1_a','Piensa en una discusión reciente en tu familia, trabajo o comunidad: dejando de lado quién tenía la razón, ¿tu comportamiento se pareció más al de un atacante (buscar ganar y dominar) o al de alguien que se retira (evitar, callar o alejarse)? ¿Por qué?')+_nav(0),
+`<h2>La Raíz del Conflicto</h2><h3>Módulo 2 · Autojusticia vs. Inseguridad</h3>
+<p>Detrás de nuestras reacciones no saludables frente al conflicto se esconden motivaciones profundas del corazón. Cuando atacamos, el fundamento de nuestro corazón suele ser la <strong>autojusticia y el orgullo</strong>: necesitamos tener la razón, proteger nuestra imagen y dominar la situación para sentirnos seguros. Cuando nos retiramos, el fundamento suele ser la <strong>inseguridad y el temor</strong>: preferimos negar o aplacar el problema con tal de evitar el dolor, el rechazo o la incomodidad.</p>
+<p>En ambos casos, el objetivo es la autoprotección o una paz superficial, y el resultado siempre termina siendo el mismo: dolor, división, amargura y distanciamiento en nuestras relaciones.</p>
+<h3>Base Bíblica</h3>
+<blockquote>“Nada hagáis por contienda o por vanagloria; antes bien con humildad, estimando cada uno a los demás como superiores a él mismo...” (Filipenses 2:3)</blockquote>
+<h3>Pregunta de Reflexión Personal</h3>`
++_q('l9_m2_a','Al observar tu patrón habitual en los conflictos, ¿qué te impulsa más a reaccionar así: el orgullo de querer demostrar que tienes la razón (autojusticia) o el miedo al rechazo y al dolor (inseguridad)?')+_nav(1),
+`<h2>El Patrón del Evangelio</h2><h3>Módulo 3 · Luchar con Gracia y Verdad</h3>
+<p>Para resolver conflictos de manera bíblica, debemos mirar cómo Dios se acercó a nosotros. Ante nuestra rebelión, Dios no dejó caer su ira para destruirnos (atacar) ni nos dio la espalda para ignorarnos (retirarse); en sacrificio vino hacia nosotros en Jesús, lleno de gracia y de verdad, confrontando nuestro pecado y abriendo el camino para la reconciliación.</p>
+<p>Vemos este mismo patrón cuando Pablo confrontó a Pedro en Antioquía:</p>
+<ul>
+<li><strong>Fue directamente a la persona:</strong> no evitó el tema ni chismeó a sus espaldas, sino que abordó el asunto cara a cara.</li>
+<li><strong>Su motivación fue el Evangelio, no el ego:</strong> no buscaba defenderse ni humillar a Pedro, sino proteger la verdad del Evangelio y la unidad de la iglesia.</li>
+<li><strong>Presentó el asunto con claridad y dio espacio para responder:</strong> expuso el problema con honestidad invitando al diálogo y al arrepentimiento.</li>
+</ul>
+<h3>Base Bíblica</h3>
+<blockquote>“Pero cuando vi que no andaban rectamente conforme a la verdad del evangelio, dije a Pedro delante de todos...” (Gálatas 2:14)</blockquote>
+<h3>Pregunta de Reflexión Personal</h3>`
++_q('l9_m3_a','Cuando necesitas hablar de un problema difícil con alguien, ¿qué te cuesta más practicar del ejemplo de Pablo: acercarte directamente sin rodeos, revisar que tu motivación sea el amor y no tu orgullo, o escuchar la respuesta del otro sin ponerte a la defensiva?')+_nav(2),
+`<h2>Pasos Hacia una Resolución Centrada en el Evangelio</h2><h3>Módulo 4</h3>
+<p>El Evangelio nos llama a arrepentirnos de nuestros impulsos de ataque o retirada y nos da el poder del Espíritu Santo para caminar hacia la restauración. Abordar un conflicto a la luz de la Cruz implica confesar primero nuestra propia autojusticia o temor delante de Dios, renunciar a la necesidad de tener la razón o de estar cómodos, y acercarnos a la otra persona hablando con honestidad y respeto.</p>
+<p>Resolver un conflicto siempre tiene un costo emocional y de humildad para ambas partes, pero podemos pagarlo con gozo porque Jesús pagó el precio supremo de su vida para resolver de raíz el conflicto más grande: nuestra separación de Dios.</p>
+<h3>Base Bíblica</h3>
+<blockquote>“Sino que siguiendo la verdad en amor, crezcamos en todo en aquel que es la cabeza, esto es, Cristo...” (Efesios 4:15)</blockquote>
+<h3>Pregunta de Reflexión Personal</h3>`
++_q('l9_m4_a','Piensa en un desacuerdo pendiente o una tensión relacional que tengas hoy: ¿qué paso concreto de humildad, confesión o diálogo honesto puedes dar esta semana confiando en la gracia de Cristo?')
++'<p>Con este ejercicio cerramos los contenidos personales de la Lección 9: El Conflicto.</p>'+_nav(3),
+`<h2 class="taller-title">Reflexión en Comunidad: Una Comunidad de Ataque y Retirada vs. una Comunidad Reconciliadora</h2>
+<p><strong>Objetivo:</strong> compartir con toda la comunidad lo que estás entendiendo de la lección. Es un espacio libre para escribir lo que quieras: aquí nadie corrige ni aprueba lo que escribes.</p>
+<div class="task-card task-group"><h3>💬 Reflexión en Comunidad</h3>
+<div class="com-q">
+<h4 class="com-h">Pregunta 1</h4>
+<p><strong>1. ¿Cómo se comporta, actúa y convive una comunidad donde los conflictos se manejan mediante el ataque o la retirada?</strong> Reflexionen sobre el ambiente que se genera cuando en una iglesia o grupo se evita hablar de frente para “no romper la paz”, se acumulan silencios incómodos, o las discusiones se convierten en batallas para demostrar quién tiene la razón.</p>
+<textarea id="com-q1" placeholder="Escribe aquí tu respuesta..." oninput="this.dataset.tocado=1"></textarea>
+<div class="com-acciones"><button class="btn btn-blue" id="com-send-1" onclick="enviarRespCom(1)">Enviar mi respuesta</button><button class="btn btn-secondary" id="com-ver-1" onclick="verRespCom(1)">Ver respuestas de otros</button></div>
+<div class="com-msg" id="com-msg-1" role="status"></div>
+<div class="com-lista" id="com-lista-1" hidden></div>
+<div class="com-count" id="com-count-1"></div>
+<div class="approval-list" id="com-chips-1"></div>
+</div>
+<div class="com-q">
+<h4 class="com-h">Pregunta 2</h4>
+<p><strong>2. ¿Cómo se comporta, actúa y convive una comunidad que aprende a resolver sus conflictos con gracia y verdad?</strong> Describan cómo se fortalece la confianza, la unidad y el testimonio cristiano cuando los creyentes se animan a conversar con honestidad, confiesan su orgullo o temor, y buscan la sanidad mutua por encima de su propia comodidad.</p>
+<textarea id="com-q2" placeholder="Escribe aquí tu respuesta..." oninput="this.dataset.tocado=1"></textarea>
+<div class="com-acciones"><button class="btn btn-blue" id="com-send-2" onclick="enviarRespCom(2)">Enviar mi respuesta</button><button class="btn btn-secondary" id="com-ver-2" onclick="verRespCom(2)">Ver respuestas de otros</button></div>
+<div class="com-msg" id="com-msg-2" role="status"></div>
+<div class="com-lista" id="com-lista-2" hidden></div>
+<div class="com-count" id="com-count-2"></div>
+<div class="approval-list" id="com-chips-2"></div>
+</div>
+</div>
+<div class="navigation-bar"><button class="btn btn-secondary" onclick="nextStep(3)">Volver al Módulo 4</button><button class="btn" onclick="finalizarSemana()">Finalizar Lección 9</button></div>`]};
+const LECX={1:LEC1,2:LEC2,3:LEC3,4:LEC4,5:LEC5,6:LEC6,7:LEC7,8:LEC8,9:LEC9};
 const ultimoPaso=n=>LECX[n]?LECX[n].etiq.length-1:5;
 
 // ---------- VISTA PREVIA (solo administradores; no guarda ni registra nada) ----------
